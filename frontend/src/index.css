@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer components {
+  .filter-btn {
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 8rem;
+    border: 1px solid var(--color-gray-300);
+    border-radius: var(--radius-md);
+    margin-bottom: 0.5rem;
+    gap: 0.2rem;
+  }
+  .dark .filter-btn {
+    background-color: white;
+  }
+
+  .filter-btn:hover {
+    border-color: var(--color-purple-400);
+    scale: 1.02;
+    box-shadow: var(--shadow-xl);
+    cursor: pointer;
+  }
+
+  .actif {
+    border-color: var(--color-purple-400);
+    border-width: 2px;
+    scale: 1.03;
+    box-shadow: var(--shadow-md);
+  }
+
+  .dark .actif {
+    background-color: var(--color-purple-200);
+  }
+}
